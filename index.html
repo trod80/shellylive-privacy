@@ -26,7 +26,7 @@
 <body>
 
 <h1>Privacy Policy for Shelly Live</h1>
-<p class="date">Last updated: 17 November 2026</p>
+<p class="date">Last updated: 17 December 2026</p>
 
 <p>Shelly Live is an Android app that shows the live readings of a Shelly Pro 3EM energy meter on your own network. It is
 published by Panos Boulougouras, an individual developer in Greece ("I", "me"). This policy explains what happens to data when
@@ -52,13 +52,15 @@ the app does not use the Shelly cloud.</p>
 <h2>2. What the app keeps on your phone</h2>
 <ul>
   <li>The meters you add: the name you give each one and its network address.</li>
+  <li>The password of a meter, if you have switched on authentication in the meter and type its password into the app. It is
+      kept encrypted, with a key held in your phone's Android Keystore.</li>
   <li>Which meter you are watching, the time window of the graph, the size of change that counts as a jump, the theme, and
       whether to keep the screen on.</li>
   <li>Whether the ads have been removed by a purchase.</li>
 </ul>
 <p>These stay in the app's private storage on your phone, and I cannot read them. If device backup is switched on in Android,
 Android may include them in your phone's backup in your own Google account, so that they can be restored on a new phone. That
-backup is run by Google under its own terms, and I have no access to it.</p>
+backup is run by Google under its own terms, and I have no access to it. Meter passwords are left out of the backup.</p>
 
 <h2>3. Ads</h2>
 <p>The app shows one banner ad on its main screen, provided by Google AdMob. To deliver ads, measure them and prevent fraud,
@@ -118,13 +120,15 @@ knowingly collect data from them.</p>
 <h2>8. Security</h2>
 <p>The app's settings are kept in its private storage, which Android protects from other apps. Google's software talks to
 Google over encrypted connections. The meter itself speaks plain, unencrypted HTTP, so its readings travel unencrypted
-between the meter and your phone. They stay inside your own network.</p>
+between the meter and your phone. They stay inside your own network. A
+meter's password is never sent, not even to the meter: the app sends it a proof that it knows the password (HTTP digest
+authentication).</p>
 
 <h2>9. Keeping and deleting data</h2>
 <ul>
   <li>Readings are not kept at all.</li>
-  <li>Settings stay on your phone until you change them, clear the app's storage (Android Settings, Apps, Shelly Live,
-      Storage, Clear storage) or uninstall the app.</li>
+  <li>Settings, with a meter's password, stay on your phone until you change them, remove the meter, clear the app's storage
+      (Android Settings, Apps, Shelly Live, Storage, Clear storage) or uninstall the app.</li>
   <li>There is no account, so nothing of yours is on any server of mine to delete.</li>
   <li>Data collected for ads is held by Google. You can manage it in your Google account and by resetting or deleting your
       advertising ID.</li>
